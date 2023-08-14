@@ -33,6 +33,10 @@ This is a POS system made specifically for Alie's Kitchen Located near DLSU
 
 # History
 
+![image](https://github.com/elidisi/AliesR/assets/141123892/93c31d46-12d7-40d8-9719-eb42a411342b)
+
 
 
 #Inventory
+
+![image](https://github.com/elidisi/AliesR/assets/141123892/67eb2a4c-50ee-43d6-9050-6907a1e3b245)
